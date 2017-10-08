@@ -1,9 +1,9 @@
-android collider
+= android collider =
 
-Android template/script project
+== Android template/script project ==
 
 * minimal set of project files allows to open in Android Studio
-* or use any source editor and make tool (on Linux)
+* or use any source editor and [[make]] tool (on Linux)
 * bytecode based [[Forth]] script engine
 * and [[assembler/compiler]] written in flex/bison/C++
 
@@ -11,3 +11,17 @@ Android template/script project
 
 <br>
 github: https://github.com/ponyatov/andron
+
+== Install ==
+
+Clone project from GitHub (default directory will disturb you with ~/android-studio)
+
+<source>
+$ cd ~ ; git clone -o gh https://github.com/ponyatov/andron.git dron
+</source>
+
+Run build scripts to compile bytecode image must be embedded into .apk
+
+<source>
+$ cd dron ; make
+</source>
