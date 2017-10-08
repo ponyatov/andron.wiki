@@ -1,0 +1,4 @@
+Forth is ultra compact and simple script language, targetted for embedding by design.
+* [https://en.wikipedia.org/wiki/Forth_(programming_language) wiki]
+
+'''andron''' uses the most compact realization variant: platform-independent [[bytecode]] interpreter
