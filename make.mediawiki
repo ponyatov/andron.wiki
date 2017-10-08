@@ -5,7 +5,7 @@ make [install]
 </source>
 
 === Download required external packages ===
-includes JDK9 and Android SDK
+includes JDK8 and Android SDK
 
 <source>
 make gz
