@@ -1,0 +1,13 @@
+android collider
+
+Android template/script project
+
+* minimal set of project files allows to open in Android Studio
+* or use any source editor and make tool (on Linux)
+* bytecode based [[Forth]] script engine
+* and [[assembler/compiler]] written in flex/bison/C++
+
+(c) Dmitry Ponyatov <[mailto:dponyatov@gmail.com]> , All rights reserved
+
+<br>
+github: https://github.com/ponyatov/andron
