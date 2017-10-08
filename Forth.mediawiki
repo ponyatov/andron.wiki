@@ -1,5 +1,6 @@
 Forth is ultra compact and simple script language, targetted for embedding by design.
 * [https://en.wikipedia.org/wiki/Forth_(programming_language) wiki]
 * [https://www.forth.com/starting-forth/ Starting FORTH] Leo Brodie
+* [http://thinking-forth.sourceforge.net/ Thinking Forth] Leo Brodie: look on [http://thinking-forth.sourceforge.net/thinking-forth-ans.pdf 21st Century] preprint
 * [http://sinclairql.speccy.org/archivo/docs/books/Threaded_interpretive_languages.pdf Writing threaded interpreters]
 '''andron''' uses the most compact realization variant: platform-independent [[bytecode]] interpreter
