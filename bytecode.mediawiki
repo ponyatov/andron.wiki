@@ -1,0 +1,5 @@
+andron uses the most compact realization variant: platform-independent bytecode interpreter
+* bytecode is safe (until you don't jailbreak access to host filesystem or OS API),
+* an engine ''is amazingly easy to port'' and run on any platform,
+* but you still can play with "machine code" if you want (write postfix assembler in Forth for example)
+* and have no risks of damage anything on your Android phone
